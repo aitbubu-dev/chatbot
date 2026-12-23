@@ -1,0 +1,78 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Databases and applicant information
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+backups/
+exports/
+
+# Logs
+*.log
+logs/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+# Additional security protection
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+credentials.json
+secrets.json
+backups/
+exports/
+logs/
+*.log
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.vscode/
+.idea/
+install_agri_hr_pilot.py
